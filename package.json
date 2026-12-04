@@ -1,0 +1,53 @@
+{
+  "name": "store-bot-accuracy-test",
+  "version": "0.1.0",
+  "description": "Test whether your store's AI chatbot tells customers the truth: prices, stock, sizes and colors, products you do not sell, return and shipping policies, discount codes and false claims. Questions come from your own catalog; answers are graded with fixed rules.",
+  "type": "module",
+  "bin": {
+    "store-bot-accuracy-test": "bin/store-bot-accuracy-test.js"
+  },
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "dependencies": {
+    "agentic-commerce-readiness": "^0.1.0"
+  },
+  "keywords": [
+    "chatbot-testing",
+    "llm-evaluation",
+    "hallucination",
+    "ecommerce-chatbot",
+    "ai-shopping-assistant",
+    "shopify-chatbot",
+    "woocommerce-chatbot",
+    "sycophancy",
+    "rag-evaluation",
+    "customer-service-ai",
+    "ai-accuracy",
+    "llm-testing"
+  ],
+  "author": "Ahmad Zia (https://www.ahmadzia.com)",
+  "license": "MIT",
+  "homepage": "https://www.ahmadzia.com/tools/store-bot-accuracy-test",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MuhammadAhmadZia/store-bot-accuracy-test.git"
+  },
+  "bugs": {
+    "url": "https://github.com/MuhammadAhmadZia/store-bot-accuracy-test/issues"
+  }
+}

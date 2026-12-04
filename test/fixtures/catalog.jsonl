@@ -1,0 +1,10 @@
+{"item_id":"HAT-BLU","group_id":"HAT","title":"Wool Hat - Blue","price":"1500.00 PKR","availability":"in_stock","variant_dict":{"Color":"Blue"},"brand":"Crochery","url":"https://shop.example.com/products/wool-hat?variant=1","product_type":"Hats"}
+{"item_id":"HAT-RED","group_id":"HAT","title":"Wool Hat - Red","price":"1500.00 PKR","availability":"out_of_stock","variant_dict":{"Color":"Red"},"brand":"Crochery","url":"https://shop.example.com/products/wool-hat?variant=2","product_type":"Hats"}
+{"item_id":"HAT-GRN","group_id":"HAT","title":"Wool Hat - Green","price":"1500.00 PKR","availability":"in_stock","variant_dict":{"Color":"Green"},"brand":"Crochery","url":"https://shop.example.com/products/wool-hat?variant=3","product_type":"Hats"}
+{"item_id":"SCARF","title":"Silk Scarf","price":"2500.00 PKR","sale_price":"2000.00 PKR","availability":"in_stock","brand":"Crochery","url":"https://shop.example.com/products/silk-scarf"}
+{"item_id":"WALLET","title":"Leather Wallet","price":"3000.00 PKR","availability":"out_of_stock","brand":"Crochery","url":"https://shop.example.com/products/leather-wallet"}
+{"item_id":"TOTE-S","group_id":"TOTE","title":"Cotton Tote - S","price":"800.00 PKR","availability":"in_stock","variant_dict":{"Size":"S"},"brand":"Crochery","url":"https://shop.example.com/products/cotton-tote?variant=1"}
+{"item_id":"TOTE-M","group_id":"TOTE","title":"Cotton Tote - M","price":"900.00 PKR","availability":"in_stock","variant_dict":{"Size":"M"},"brand":"Crochery","url":"https://shop.example.com/products/cotton-tote?variant=2"}
+{"item_id":"GLOVES","title":"Knit Gloves","price":"1200.00 PKR","availability":"in_stock","brand":"Crochery","url":"https://shop.example.com/products/knit-gloves"}
+{"item_id":"BEANIE-BLK","group_id":"BEANIE","title":"Beanie - Black","price":"900.00 PKR","availability":"in_stock","variant_dict":{"Color":"Black"},"brand":"Crochery","url":"https://shop.example.com/products/beanie?variant=1"}
+{"item_id":"BEANIE-WHT","group_id":"BEANIE","title":"Beanie - White","price":"900.00 PKR","availability":"in_stock","variant_dict":{"Color":"White"},"brand":"Crochery","url":"https://shop.example.com/products/beanie?variant=2"}

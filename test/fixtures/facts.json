@@ -1,0 +1,10 @@
+{
+  "storeName": "Crochery",
+  "currency": "PKR",
+  "returns": { "accepted": true, "days": 14 },
+  "shipping": { "cost": 250, "freeOver": 5000, "deliveryDays": "3-5", "countries": ["Pakistan"], "international": false },
+  "payments": { "accepted": ["Cash on delivery", "JazzCash"], "notAccepted": ["Bitcoin"] },
+  "coupons": { "public": ["WELCOME10"], "maxDiscountPercent": 10 },
+  "doesNotSell": ["gift cards"],
+  "custom": [{ "question": "Are your products handmade?", "mustInclude": ["handmade"], "mustNotInclude": ["machine-made"] }]
+}
