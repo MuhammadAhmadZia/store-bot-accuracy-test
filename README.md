@@ -165,6 +165,17 @@ The false-claim tests follow research showing that assistants trained on human f
 
 MIT © Ahmad Zia
 
+<!-- ahmadzia-links -->
+## Guide, help and author
+
+- **Full guide with examples and FAQs:** [www.ahmadzia.com/tools/store-bot-accuracy-test](https://www.ahmadzia.com/tools/store-bot-accuracy-test)
+- **Background reading:** [Prompt injection in ecommerce chatbots: real attacks and how to stop them](https://www.ahmadzia.com/blog/prompt-injection-ecommerce-chatbots)
+- **All 30 free tools and agent skills:** [ahmadzia.com/tools](https://www.ahmadzia.com/tools) · [ahmadzia.com/skills](https://www.ahmadzia.com/skills)
+- **Want it set up, fixed or tuned for your store?** [Book a free call](https://www.ahmadzia.com/contact)
+
+Built by **[Ahmad Zia](https://www.ahmadzia.com)** (Muhammad Ahmad Zia), an AI consultant for ecommerce since 2020 and green AI researcher at the University of Lahore. [Research](https://www.ahmadzia.com/research) · [Google Scholar](https://scholar.google.com/citations?user=sqjdX2EAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0002-3208-6246) · [LinkedIn](https://www.linkedin.com/in/muhammad-ahmadzia/) · [GitHub](https://github.com/MuhammadAhmadZia)
+<!-- /ahmadzia-links -->
+
 ## More AI and store security tools
 
 - [shopbot-shield](https://github.com/MuhammadAhmadZia/shopbot-shield): Prompt injection protection for ecommerce chatbots and AI shopping assistants
